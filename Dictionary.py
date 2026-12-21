@@ -1,0 +1,10 @@
+student={
+    "name":"Aishu",
+    "age":21,
+    "course":"BCA"
+}
+print(student["age"])
+print(len(student["course"]))
+print(student.keys())
+print(student.values())
+print(student.items())
