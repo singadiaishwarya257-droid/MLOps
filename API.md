@@ -35,4 +35,18 @@
      check installation:
      streamlit --version
      
+     -----------------------------------------------------------
+     # frontend folder(File explorer)
+     > To run fronted, commands are the:
+        1) python -m venv venv
+        2) .\venv\scripts\Activate
+        3)  pip install streamlit
+        4) streamlit run app.py
+
+      > To run Streamlit:
+        streamlit run app.py
+
+      >  
+  
+
 
