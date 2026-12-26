@@ -26,7 +26,8 @@
   8) CMD ["uvcorn", "app:app","--host","
   0.0.0.0."] 
 
-#   container contains -source code
+#   container contains -
+                        source code
                         dependencies
                         packages
 
